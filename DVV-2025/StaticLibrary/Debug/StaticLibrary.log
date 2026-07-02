@@ -1,0 +1,23 @@
+﻿Сборка начата 12.12.2025 2:34:41.
+Уровень детализации журнала: Normal.     1>Проект "D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\StaticLibrary\StaticLibrary.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "Debug\StaticLibrary.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "Debug\StaticLibrary.tlog\unsuccessfulbuild".
+       ClCompile:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /Oy- /D WIN32 /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Fo"Debug\\" /Fd"D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\Debug\StaticLibrary.pdb" /external:W3 /Gd /TP /analyze- /FC /errorReport:prompt Library.cpp
+         Library.cpp
+       Lib:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\Lib.exe /OUT:"D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\Debug\StaticLibrary.lib" /NOLOGO /MACHINE:X86 Debug\Library.obj
+         StaticLibrary.vcxproj -> D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\Debug\StaticLibrary.lib
+       FinalizeBuildStatus:
+         Файл "Debug\StaticLibrary.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Debug\StaticLibrary.tlog\StaticLibrary.lastbuildstate".
+     1>Сборка проекта "D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\StaticLibrary\StaticLibrary.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:03.24

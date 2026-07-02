@@ -1,0 +1,136 @@
+number function mult( number x, number y, number z, number v)
+[
+return x * y * z * v;
+]
+
+proc function printHeader()
+[
+var line  h = "--- START TEST ---";
+output h;
+return;
+]
+
+main
+[
+printHeader();
+
+var number a = 10;
+var number b = 5;
+var number c; 				
+
+var line msg;
+
+c = a + b / 5;
+output c;
+
+var number h;
+h = atoii("99");
+
+c = mult(a, 5, 4, h) + 2;
+output c;
+
+var number sh;
+sh = 1 { 3 } 2;
+ 
+output sh;
+
+sh = 16 } 2;
+output sh;
+
+var number mod;
+mod = 10 % 3;
+output mod;
+
+var number p;
+p = poww(2, 5);
+output p;
+
+var line str1 = "Alpha";
+var line str2 = "Beta";
+var line str3;
+
+str3 = concat(str1, str2);
+output str3;
+
+var number len;
+len = slength(str3);
+output len;
+
+var number cmp;
+cmp = compare("A", "A");
+output cmp;
+
+var line copy;
+copy = copystr("Original");
+output copy;
+
+
+is a ! b
+#
+    istrue [
+        msg = "a != b";
+        output msg;
+    ]
+    isfalse[
+        msg = "a == b";
+        output msg;
+    ]
+#
+var number chislo = 999;
+
+
+is chislo ~ 1000
+#
+    istrue [
+        msg = "999 >= 1000";
+        output msg;
+    ]
+    isfalse [
+        msg = "999 < 1000";
+        output msg;
+    ]
+#
+
+var number bin;
+bin = 0b101;
+output bin;
+
+
+var number i = 0;
+
+
+is i @ 3
+#
+    cycle [
+        output i;
+        i = i + 1;
+    ]
+#
+
+
+switch (i)
+#
+    case 3 [
+        msg = "Case 3";
+        output msg;
+        break;
+    ]
+    case 4 [
+        msg = "Case 4";
+        output msg;
+        break;
+    ]
+    default [
+        msg = "Default ";
+        output msg;
+    ]
+#
+
+var char ch = 'R'; 
+output ch;
+
+writeline;
+
+var line footer = "--- END TEST ---";
+output footer;
+]

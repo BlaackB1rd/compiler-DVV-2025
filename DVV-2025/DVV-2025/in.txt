@@ -1,0 +1,80 @@
+number function Sum(number A, number B)
+[
+    return A + B;
+]
+
+proc function stand(line a, line b)
+[
+	var line str;
+	str = concat(a,b);
+        output "Result: ";
+	output str;
+	writeline;
+	return;
+]
+
+main
+[
+    var number Val;
+    var number Result;
+    var line Msg;
+
+    Val = 10;
+    Result = Sum(Val, 5); 
+    output Result;
+
+    var number HexVal;
+    HexVal = 255 { 2;
+    output HexVal;
+
+    var number BinVal;
+    BinVal = 0b1000 } 1;
+    output BinVal;
+
+    is BinVal & 4 #
+        istrue [
+            Msg = "BinVal is 4";
+            output Msg;
+        ]
+        isfalse [
+            Msg = "BinVal is NOT 4";
+            output Msg;
+        ]
+    #
+
+    var number Iterator;
+    Iterator = 0;
+    
+    is Iterator < 3 #
+        cycle [
+            output Iterator;
+            Iterator = Iterator + 1;
+        ]
+    #
+
+    switch (Iterator)
+    [
+        case 1 [
+            Msg = "It is one";
+            output Msg;
+            break;
+        ]
+        case 3 [
+            Msg = "It is three - Loop finished";
+            output Msg;
+            break;
+        ]
+        default [
+            Msg = "Default case";
+            output Msg;
+        ]
+    ]
+
+    var char Symbol;
+    Symbol = 'F';
+    output Symbol;
+    
+    var line Hello;
+    Hello = "End of Program";
+    output Hello;
+]

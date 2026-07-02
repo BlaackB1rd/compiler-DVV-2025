@@ -1,0 +1,29 @@
+﻿Сборка начата 15.12.2025 17:10:58.
+Уровень детализации журнала: Normal.     1>Проект "D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\Assembler\Assembler.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "Debug\Assembler.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "Debug\Assembler.tlog\unsuccessfulbuild".
+       _MASM:
+         Assembling ..\Debug\in.txt.asm...
+         cmd.exe /C "C:\Users\jeffd\AppData\Local\Temp\tmp494d3b07863849029fcffefea1da31ea.cmd"
+         ml.exe /c /nologo /Zi /Fo"Debug\in.txt.obj" /W3 /errorReport:prompt  /Ta..\Debug\in.txt.asm
+     1>Проект "D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\Assembler\Assembler.vcxproj" (1) выполняет сборку "D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\StaticLibrary\StaticLibrary.vcxproj" (2:3) в узле 2 (целевые объекты GetProjectInfoForReference).
+     2>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+     2>Сборка проекта "D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\StaticLibrary\StaticLibrary.vcxproj" завершена (целевые объекты GetProjectInfoForReference).
+     1>Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\link.exe /ERRORREPORT:PROMPT /OUT:"D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\Debug\Assembler.exe" /INCREMENTAL /ILK:"Debug\Assembler.ilk" /NOLOGO /LIBPATH:"D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\Debug" ucrtd.lib vcruntimed.lib msvcrtd.lib legacy_stdio_definitions.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /NODEFAULTLIB:libcmt.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\Debug\Assembler.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\Debug\Assembler.lib" /MACHINE:X86 "D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\Debug\StaticLibrary.lib"
+         Debug\in.txt.obj
+         Assembler.vcxproj -> D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\Debug\Assembler.exe
+       FinalizeBuildStatus:
+         Файл "Debug\Assembler.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Debug\Assembler.tlog\Assembler.lastbuildstate".
+     1>Сборка проекта "D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\Assembler\Assembler.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:01.93

@@ -1,0 +1,86 @@
+﻿Сборка начата 08.12.2025 0:49:19.
+Уровень детализации журнала: Normal.     1>Проект "D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\DVV-2025.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+         Создание каталога "D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\x64\Debug\".
+         Создание каталога "x64\Debug\DVV-2025.tlog\".
+       InitializeBuildStatus:
+         Создание "x64\Debug\DVV-2025.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "x64\Debug\DVV-2025.tlog\unsuccessfulbuild".
+       ClCompile:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Fo"x64\Debug\\" /Fd"x64\Debug\vc143.pdb" /external:W3 /Gd /TP /FC /errorReport:prompt "DVV-2025.cpp" Error.cpp FST.cpp Generator.cpp GRB.cpp In.cpp IT.cpp LexAnalysis.cpp Log.cpp LT.cpp MFST.cpp Parm.cpp PolishNotation.cpp SemAnalysis.cpp
+         DVV-2025.cpp
+         Error.cpp
+         FST.cpp
+         Generator.cpp
+     1>D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\Generator.cpp(151,9): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+         GRB.cpp
+         In.cpp
+         IT.cpp
+     1>D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\IT.cpp(67,42): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+         LexAnalysis.cpp
+     1>D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\LexAnalysis.cpp(102,19): warning C4267: инициализация: преобразование из "size_t" в "unsigned int"; возможна потеря данных
+         Log.cpp
+     1>D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\Log.cpp(51,12): warning C4267: +=: преобразование из "size_t" в "int"; возможна потеря данных
+         LT.cpp
+         MFST.cpp
+         Parm.cpp
+         PolishNotation.cpp
+     1>D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(75,22): warning C4267: return: преобразование из "size_t" в "int"; возможна потеря данных
+     1>D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,46): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+     1>D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,79): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+     1>D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,105): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+     1>D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,132): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+     1>D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,158): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+     1>D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,188): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+     1>D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,217): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+     1>D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,241): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+     1>D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,270): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+     1>D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,296): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+         SemAnalysis.cpp
+         Создание кода...
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe /ERRORREPORT:PROMPT /OUT:"D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\x64\Debug\DVV-2025.exe" /INCREMENTAL /ILK:"x64\Debug\DVV-2025.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\x64\Debug\DVV-2025.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\x64\Debug\DVV-2025.lib" /MACHINE:X64 "x64\Debug\DVV-2025.obj"
+         x64\Debug\Error.obj
+         x64\Debug\FST.obj
+         x64\Debug\Generator.obj
+         x64\Debug\GRB.obj
+         x64\Debug\In.obj
+         x64\Debug\IT.obj
+         x64\Debug\LexAnalysis.obj
+         x64\Debug\Log.obj
+         x64\Debug\LT.obj
+         x64\Debug\MFST.obj
+         x64\Debug\Parm.obj
+         x64\Debug\PolishNotation.obj
+         x64\Debug\SemAnalysis.obj
+         DVV-2025.vcxproj -> D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\x64\Debug\DVV-2025.exe
+       FinalizeBuildStatus:
+         Файл "x64\Debug\DVV-2025.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "x64\Debug\DVV-2025.tlog\DVV-2025.lastbuildstate".
+     1>Сборка проекта "D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\DVV-2025.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+
+       "D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\DVV-2025.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект ClCompile) -> 
+         D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\Generator.cpp(151,9): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+         D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\IT.cpp(67,42): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+         D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\LexAnalysis.cpp(102,19): warning C4267: инициализация: преобразование из "size_t" в "unsigned int"; возможна потеря данных
+         D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\Log.cpp(51,12): warning C4267: +=: преобразование из "size_t" в "int"; возможна потеря данных
+         D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(75,22): warning C4267: return: преобразование из "size_t" в "int"; возможна потеря данных
+         D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,46): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+         D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,79): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+         D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,105): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+         D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,132): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+         D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,158): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+         D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,188): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+         D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,217): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+         D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,241): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+         D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,270): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+         D:\2 КУРС\КПО\Курсовой КПО\DVV-2025\DVV-2025\DVV-2025\PolishNotation.cpp(177,296): warning C4554: "&": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+
+    Предупреждений: 15
+    Ошибок: 0
+
+Прошло времени 00:00:20.15

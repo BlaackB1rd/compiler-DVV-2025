@@ -1,0 +1,526 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\SemAnalysis.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\SemAnalysis.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\PolishNotation.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\PolishNotation.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Parm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\Parm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\MFST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\MFST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\LT.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\LT.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Log.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\Log.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\LexAnalysis.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\LexAnalysis.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Error.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\Error.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\DVV-2025.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\DVV-2025.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9B2F74C-A939-4159-8B88-3490543D0397}|Assembler\\Assembler.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\Debug\\in.txt.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B9B2F74C-A939-4159-8B88-3490543D0397}|Assembler\\Assembler.vcxproj|solutionrelative:Debug\\in.txt.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Generator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\Generator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Generator.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\Generator.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\GRB.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\GRB.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\FST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\FST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\FST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\FST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4C37221-9B42-4B51-889B-D12F63D24B84}|StaticLibrary\\StaticLibrary.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\StaticLibrary\\Library.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4C37221-9B42-4B51-889B-D12F63D24B84}|StaticLibrary\\StaticLibrary.vcxproj|solutionrelative:StaticLibrary\\Library.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\IT.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\IT.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\In.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\In.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\LT.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\LT.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\IT.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\IT.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\PolishNotation.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\PolishNotation.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\SemAnalysis.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\SemAnalysis.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\LexAnalysis.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\LexAnalysis.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\In.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\In.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\GRB.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\GRB.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Graphs.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\Graphs.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\MFST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\MFST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Parm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\Parm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\stdafx.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\stdafx.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Log.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\Log.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Error.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{066AFCEA-3D52-4865-BFA3-175EC23F5943}|DVV-2025\\DVV-2025.vcxproj|solutionrelative:DVV-2025\\Error.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Error.cpp",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Error.cpp",
+              "RelativeDocumentMoniker": "DVV-2025\\Error.cpp",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Error.cpp",
+              "RelativeToolTip": "DVV-2025\\Error.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T21:35:15.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LexAnalysis.cpp",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\LexAnalysis.cpp",
+              "RelativeDocumentMoniker": "DVV-2025\\LexAnalysis.cpp",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\LexAnalysis.cpp",
+              "RelativeToolTip": "DVV-2025\\LexAnalysis.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJIBAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T21:36:39.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MFST.cpp",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\MFST.cpp",
+              "RelativeDocumentMoniker": "DVV-2025\\MFST.cpp",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\MFST.cpp",
+              "RelativeToolTip": "DVV-2025\\MFST.cpp",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAAADEAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T21:37:19.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "in.txt.asm",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\Debug\\in.txt.asm",
+              "RelativeDocumentMoniker": "Debug\\in.txt.asm",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\Debug\\in.txt.asm",
+              "RelativeToolTip": "Debug\\in.txt.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T16:53:40.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SemAnalysis.cpp",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\SemAnalysis.cpp",
+              "RelativeDocumentMoniker": "DVV-2025\\SemAnalysis.cpp",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\SemAnalysis.cpp",
+              "RelativeToolTip": "DVV-2025\\SemAnalysis.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAK0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T21:38:07.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Generator.h",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Generator.h",
+              "RelativeDocumentMoniker": "DVV-2025\\Generator.h",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Generator.h",
+              "RelativeToolTip": "DVV-2025\\Generator.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T21:40:41.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DVV-2025.cpp",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\DVV-2025.cpp",
+              "RelativeDocumentMoniker": "DVV-2025\\DVV-2025.cpp",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\DVV-2025.cpp",
+              "RelativeToolTip": "DVV-2025\\DVV-2025.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T21:37:08.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Log.cpp",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Log.cpp",
+              "RelativeDocumentMoniker": "DVV-2025\\Log.cpp",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Log.cpp",
+              "RelativeToolTip": "DVV-2025\\Log.cpp",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAC8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T21:36:48.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LT.cpp",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\LT.cpp",
+              "RelativeDocumentMoniker": "DVV-2025\\LT.cpp",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\LT.cpp",
+              "RelativeToolTip": "DVV-2025\\LT.cpp",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADEAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T21:36:57.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Parm.cpp",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Parm.cpp",
+              "RelativeDocumentMoniker": "DVV-2025\\Parm.cpp",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Parm.cpp",
+              "RelativeToolTip": "DVV-2025\\Parm.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T21:37:33.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PolishNotation.cpp",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\PolishNotation.cpp",
+              "RelativeDocumentMoniker": "DVV-2025\\PolishNotation.cpp",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\PolishNotation.cpp",
+              "RelativeToolTip": "DVV-2025\\PolishNotation.cpp",
+              "ViewState": "AgIAALEAAAAAAAAAAAAAACEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T21:37:53.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FST.h",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\FST.h",
+              "RelativeDocumentMoniker": "DVV-2025\\FST.h",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\FST.h",
+              "RelativeToolTip": "DVV-2025\\FST.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T21:40:27.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Library.cpp",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\StaticLibrary\\Library.cpp",
+              "RelativeDocumentMoniker": "StaticLibrary\\Library.cpp",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\StaticLibrary\\Library.cpp",
+              "RelativeToolTip": "StaticLibrary\\Library.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T22:14:55.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Generator.cpp",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Generator.cpp",
+              "RelativeDocumentMoniker": "DVV-2025\\Generator.cpp",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Generator.cpp",
+              "RelativeToolTip": "DVV-2025\\Generator.cpp",
+              "ViewState": "AgIAALcAAAAAAAAAAAAAAKoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T21:35:54.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FST.cpp",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\FST.cpp",
+              "RelativeDocumentMoniker": "DVV-2025\\FST.cpp",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\FST.cpp",
+              "RelativeToolTip": "DVV-2025\\FST.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T21:35:41.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GRB.cpp",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\GRB.cpp",
+              "RelativeDocumentMoniker": "DVV-2025\\GRB.cpp",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\GRB.cpp",
+              "RelativeToolTip": "DVV-2025\\GRB.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T21:36:03.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IT.cpp",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\IT.cpp",
+              "RelativeDocumentMoniker": "DVV-2025\\IT.cpp",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\IT.cpp",
+              "RelativeToolTip": "DVV-2025\\IT.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T21:36:22.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "In.cpp",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\In.cpp",
+              "RelativeDocumentMoniker": "DVV-2025\\In.cpp",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\In.cpp",
+              "RelativeToolTip": "DVV-2025\\In.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T21:36:14.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LT.h",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\LT.h",
+              "RelativeDocumentMoniker": "DVV-2025\\LT.h",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\LT.h",
+              "RelativeToolTip": "DVV-2025\\LT.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T21:42:36.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IT.h",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\IT.h",
+              "RelativeDocumentMoniker": "DVV-2025\\IT.h",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\IT.h",
+              "RelativeToolTip": "DVV-2025\\IT.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T21:41:56.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PolishNotation.h",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\PolishNotation.h",
+              "RelativeDocumentMoniker": "DVV-2025\\PolishNotation.h",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\PolishNotation.h",
+              "RelativeToolTip": "DVV-2025\\PolishNotation.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T21:43:45.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SemAnalysis.h",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\SemAnalysis.h",
+              "RelativeDocumentMoniker": "DVV-2025\\SemAnalysis.h",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\SemAnalysis.h",
+              "RelativeToolTip": "DVV-2025\\SemAnalysis.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T21:44:07.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LexAnalysis.h",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\LexAnalysis.h",
+              "RelativeDocumentMoniker": "DVV-2025\\LexAnalysis.h",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\LexAnalysis.h",
+              "RelativeToolTip": "DVV-2025\\LexAnalysis.h",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAADMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T21:42:13.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "In.h",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\In.h",
+              "RelativeDocumentMoniker": "DVV-2025\\In.h",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\In.h",
+              "RelativeToolTip": "DVV-2025\\In.h",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T21:41:45.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GRB.h",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\GRB.h",
+              "RelativeDocumentMoniker": "DVV-2025\\GRB.h",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\GRB.h",
+              "RelativeToolTip": "DVV-2025\\GRB.h",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAADsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T21:41:06.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Graphs.h",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Graphs.h",
+              "RelativeDocumentMoniker": "DVV-2025\\Graphs.h",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Graphs.h",
+              "RelativeToolTip": "DVV-2025\\Graphs.h",
+              "ViewState": "AgIAALEAAAAAAAAAAAAAADYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T21:40:53.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MFST.h",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\MFST.h",
+              "RelativeDocumentMoniker": "DVV-2025\\MFST.h",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\MFST.h",
+              "RelativeToolTip": "DVV-2025\\MFST.h",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAFYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T21:42:48.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Parm.h",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Parm.h",
+              "RelativeDocumentMoniker": "DVV-2025\\Parm.h",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Parm.h",
+              "RelativeToolTip": "DVV-2025\\Parm.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T21:42:58.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "stdafx.h",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\stdafx.h",
+              "RelativeDocumentMoniker": "DVV-2025\\stdafx.h",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\stdafx.h",
+              "RelativeToolTip": "DVV-2025\\stdafx.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T21:41:29.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Log.h",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Log.h",
+              "RelativeDocumentMoniker": "DVV-2025\\Log.h",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Log.h",
+              "RelativeToolTip": "DVV-2025\\Log.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T21:42:25.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Error.h",
+              "DocumentMoniker": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Error.h",
+              "RelativeDocumentMoniker": "DVV-2025\\Error.h",
+              "ToolTip": "D:\\2 \u041A\u0423\u0420\u0421\\\u041A\u041F\u041E\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u041A\u041F\u041E\\DVV-2025\\DVV-2025\\DVV-2025\\Error.h",
+              "RelativeToolTip": "DVV-2025\\Error.h",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T21:40:15.914Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
